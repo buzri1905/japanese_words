@@ -1,32 +1,32 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "words": [
     {
-      "id": 36,
+      "id": 418,
       "level": "N5",
-      "word": "高い",
-      "reading": "たかい",
-      "meaning": "비싸다, 높다",
-      "example": "この<ruby>時計<rt>とけい</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いです。",
-      "example_meaning": "이 시계는 비쌉니다."
+      "word": "一番",
+      "reading": "いちばん",
+      "meaning": "제일, 가장",
+      "example": "<ruby>一番<rt>いちばん</rt></ruby><ruby>好<rt>す</rt></ruby>きな<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>です。",
+      "example_meaning": "제일 좋아하는 음식입니다."
     },
     {
-      "id": 335,
+      "id": 177,
       "level": "N5",
-      "word": "部屋",
-      "reading": "へや",
-      "meaning": "방",
-      "example": "<ruby>部屋<rt>へや</rt></ruby>がきれいです。",
-      "example_meaning": "방이 깨끗합니다."
+      "word": "日本",
+      "reading": "にほん",
+      "meaning": "일본",
+      "example": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいます。",
+      "example_meaning": "일본에 살고 있습니다."
     },
     {
-      "id": 538,
+      "id": 778,
       "level": "N4",
-      "word": "通う",
-      "reading": "かよう",
-      "meaning": "다니다",
-      "example": "<ruby>学校<rt>がっこう</rt></ruby>に<ruby>通<rt>かよ</rt></ruby>っています。",
-      "example_meaning": "학교에 다니고 있습니다."
+      "word": "安全",
+      "reading": "あんぜん",
+      "meaning": "안전하다",
+      "example": "ここは<ruby>安全<rt>あんぜん</rt></ruby>です。",
+      "example_meaning": "여기는 안전합니다."
     }
   ]
 }
