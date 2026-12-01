@@ -1,32 +1,32 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "words": [
     {
-      "id": 418,
+      "id": 222,
       "level": "N5",
-      "word": "一番",
-      "reading": "いちばん",
-      "meaning": "제일, 가장",
-      "example": "<ruby>一番<rt>いちばん</rt></ruby><ruby>好<rt>す</rt></ruby>きな<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>です。",
-      "example_meaning": "제일 좋아하는 음식입니다."
+      "word": "きれい",
+      "reading": "きれい",
+      "meaning": "예쁘다, 깨끗하다",
+      "example": "<ruby>花<rt>はな</rt></ruby>がきれいです。",
+      "example_meaning": "꽃이 예쁩니다."
     },
     {
-      "id": 177,
+      "id": 64,
       "level": "N5",
-      "word": "日本",
-      "reading": "にほん",
-      "meaning": "일본",
-      "example": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいます。",
-      "example_meaning": "일본에 살고 있습니다."
+      "word": "四",
+      "reading": "よん",
+      "meaning": "4, 넷",
+      "example": "<ruby>四<rt>よん</rt></ruby><ruby>月<rt>がつ</rt></ruby>になりました。",
+      "example_meaning": "4월이 되었습니다."
     },
     {
-      "id": 778,
+      "id": 814,
       "level": "N4",
-      "word": "安全",
-      "reading": "あんぜん",
-      "meaning": "안전하다",
-      "example": "ここは<ruby>安全<rt>あんぜん</rt></ruby>です。",
-      "example_meaning": "여기는 안전합니다."
+      "word": "それに",
+      "reading": "それに",
+      "meaning": "게다가",
+      "example": "<ruby>安<rt>やす</rt></ruby>くて、それにおいしいです。",
+      "example_meaning": "싸고 게다가 맛있습니다."
     }
   ]
 }
