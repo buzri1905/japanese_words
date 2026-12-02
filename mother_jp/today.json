@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "words": [
     {
-      "id": 222,
+      "id": 210,
       "level": "N5",
-      "word": "きれい",
-      "reading": "きれい",
-      "meaning": "예쁘다, 깨끗하다",
-      "example": "<ruby>花<rt>はな</rt></ruby>がきれいです。",
-      "example_meaning": "꽃이 예쁩니다."
+      "word": "冷たい",
+      "reading": "つめたい",
+      "meaning": "차갑다",
+      "example": "<ruby>冷<rt>つめ</rt></ruby>たい<ruby>水<rt>みず</rt></ruby>をください。",
+      "example_meaning": "차가운 물을 주세요."
     },
     {
-      "id": 64,
+      "id": 379,
       "level": "N5",
-      "word": "四",
-      "reading": "よん",
-      "meaning": "4, 넷",
-      "example": "<ruby>四<rt>よん</rt></ruby><ruby>月<rt>がつ</rt></ruby>になりました。",
-      "example_meaning": "4월이 되었습니다."
+      "word": "ペン",
+      "reading": "ペン",
+      "meaning": "펜",
+      "example": "ペンを<ruby>貸<rt>か</rt></ruby>してください。",
+      "example_meaning": "펜을 빌려 주세요."
     },
     {
-      "id": 814,
+      "id": 639,
       "level": "N4",
-      "word": "それに",
-      "reading": "それに",
-      "meaning": "게다가",
-      "example": "<ruby>安<rt>やす</rt></ruby>くて、それにおいしいです。",
-      "example_meaning": "싸고 게다가 맛있습니다."
+      "word": "店員",
+      "reading": "てんいん",
+      "meaning": "점원",
+      "example": "<ruby>店員<rt>てんいん</rt></ruby>が<ruby>親切<rt>しんせつ</rt></ruby>です。",
+      "example_meaning": "점원이 친절합니다."
     }
   ]
 }
