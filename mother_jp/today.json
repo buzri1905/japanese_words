@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "words": [
     {
-      "id": 210,
+      "id": 137,
       "level": "N5",
-      "word": "冷たい",
-      "reading": "つめたい",
-      "meaning": "차갑다",
-      "example": "<ruby>冷<rt>つめ</rt></ruby>たい<ruby>水<rt>みず</rt></ruby>をください。",
-      "example_meaning": "차가운 물을 주세요."
+      "word": "赤",
+      "reading": "あか",
+      "meaning": "빨강",
+      "example": "<ruby>赤<rt>あか</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。",
+      "example_meaning": "빨간색을 좋아합니다."
     },
     {
-      "id": 379,
+      "id": 263,
       "level": "N5",
-      "word": "ペン",
-      "reading": "ペン",
-      "meaning": "펜",
-      "example": "ペンを<ruby>貸<rt>か</rt></ruby>してください。",
-      "example_meaning": "펜을 빌려 주세요."
+      "word": "分かる",
+      "reading": "わかる",
+      "meaning": "알다, 이해하다",
+      "example": "<ruby>意味<rt>いみ</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かりません。",
+      "example_meaning": "의미를 모르겠습니다."
     },
     {
-      "id": 639,
+      "id": 650,
       "level": "N4",
-      "word": "店員",
-      "reading": "てんいん",
-      "meaning": "점원",
-      "example": "<ruby>店員<rt>てんいん</rt></ruby>が<ruby>親切<rt>しんせつ</rt></ruby>です。",
-      "example_meaning": "점원이 친절합니다."
+      "word": "教会",
+      "reading": "きょうかい",
+      "meaning": "교회",
+      "example": "<ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>教会<rt>きょうかい</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。",
+      "example_meaning": "일요일에 교회에 갑니다."
     }
   ]
 }
