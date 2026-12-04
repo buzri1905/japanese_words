@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "words": [
     {
-      "id": 137,
+      "id": 117,
       "level": "N5",
-      "word": "赤",
-      "reading": "あか",
-      "meaning": "빨강",
-      "example": "<ruby>赤<rt>あか</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。",
-      "example_meaning": "빨간색을 좋아합니다."
+      "word": "弟",
+      "reading": "おとうと",
+      "meaning": "남동생",
+      "example": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>高校生<rt>こうこうせい</rt></ruby>です。",
+      "example_meaning": "남동생은 고등학생입니다."
     },
     {
-      "id": 263,
+      "id": 361,
       "level": "N5",
-      "word": "分かる",
-      "reading": "わかる",
-      "meaning": "알다, 이해하다",
-      "example": "<ruby>意味<rt>いみ</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かりません。",
-      "example_meaning": "의미를 모르겠습니다."
+      "word": "傘",
+      "reading": "かさ",
+      "meaning": "우산",
+      "example": "<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>きます。",
+      "example_meaning": "우산을 가지고 갑니다."
     },
     {
-      "id": 650,
+      "id": 659,
       "level": "N4",
-      "word": "教会",
-      "reading": "きょうかい",
-      "meaning": "교회",
-      "example": "<ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>教会<rt>きょうかい</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。",
-      "example_meaning": "일요일에 교회에 갑니다."
+      "word": "道路",
+      "reading": "どうろ",
+      "meaning": "도로",
+      "example": "<ruby>道路<rt>どうろ</rt></ruby>が<ruby>混<rt>こ</rt></ruby>んでいます。",
+      "example_meaning": "도로가 막힙니다."
     }
   ]
 }
