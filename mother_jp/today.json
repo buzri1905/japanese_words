@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "words": [
     {
-      "id": 412,
+      "id": 165,
       "level": "N5",
-      "word": "時々",
-      "reading": "ときどき",
-      "meaning": "때때로, 가끔",
-      "example": "<ruby>時々<rt>ときどき</rt></ruby><ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
-      "example_meaning": "가끔 영화를 봅니다."
+      "word": "上",
+      "reading": "うえ",
+      "meaning": "위",
+      "example": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>があります。",
+      "example_meaning": "책상 위에 책이 있습니다."
     },
     {
-      "id": 229,
+      "id": 106,
       "level": "N5",
-      "word": "嫌い",
-      "reading": "きらい",
-      "meaning": "싫어하다",
-      "example": "<ruby>虫<rt>むし</rt></ruby>が<ruby>嫌<rt>きら</rt></ruby>いです。",
-      "example_meaning": "벌레를 싫어합니다."
+      "word": "秋",
+      "reading": "あき",
+      "meaning": "가을",
+      "example": "<ruby>秋<rt>あき</rt></ruby>は<ruby>涼<rt>すず</rt></ruby>しいです。",
+      "example_meaning": "가을은 시원합니다."
     },
     {
-      "id": 472,
+      "id": 514,
       "level": "N4",
-      "word": "困る",
-      "reading": "こまる",
-      "meaning": "곤란하다, 난처하다",
-      "example": "<ruby>道<rt>みち</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からなくて<ruby>困<rt>こま</rt></ruby>りました。",
-      "example_meaning": "길을 몰라서 난처했습니다."
+      "word": "賛成する",
+      "reading": "さんせいする",
+      "meaning": "찬성하다",
+      "example": "その<ruby>意見<rt>いけん</rt></ruby>に<ruby>賛成<rt>さんせい</rt></ruby>します。",
+      "example_meaning": "그 의견에 찬성합니다."
     }
   ]
 }
