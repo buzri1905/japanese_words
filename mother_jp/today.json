@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "words": [
     {
-      "id": 165,
+      "id": 181,
       "level": "N5",
-      "word": "上",
-      "reading": "うえ",
-      "meaning": "위",
+      "word": "古い",
+      "reading": "ふるい",
+      "meaning": "낡다, 오래되다",
+      "example": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>いです。",
+      "example_meaning": "이 책은 오래되었습니다."
+    },
+    {
+      "id": 264,
+      "level": "N5",
+      "word": "ある",
+      "reading": "ある",
+      "meaning": "있다(사물)",
       "example": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>があります。",
       "example_meaning": "책상 위에 책이 있습니다."
     },
     {
-      "id": 106,
-      "level": "N5",
-      "word": "秋",
-      "reading": "あき",
-      "meaning": "가을",
-      "example": "<ruby>秋<rt>あき</rt></ruby>は<ruby>涼<rt>すず</rt></ruby>しいです。",
-      "example_meaning": "가을은 시원합니다."
-    },
-    {
-      "id": 514,
+      "id": 604,
       "level": "N4",
-      "word": "賛成する",
-      "reading": "さんせいする",
-      "meaning": "찬성하다",
-      "example": "その<ruby>意見<rt>いけん</rt></ruby>に<ruby>賛成<rt>さんせい</rt></ruby>します。",
-      "example_meaning": "그 의견에 찬성합니다."
+      "word": "最近",
+      "reading": "さいきん",
+      "meaning": "최근",
+      "example": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>忙<rt>いそが</rt></ruby>しいです。",
+      "example_meaning": "최근에 바쁩니다."
     }
   ]
 }
