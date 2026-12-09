@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "words": [
     {
-      "id": 181,
+      "id": 193,
       "level": "N5",
-      "word": "古い",
-      "reading": "ふるい",
-      "meaning": "낡다, 오래되다",
-      "example": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>いです。",
-      "example_meaning": "이 책은 오래되었습니다."
+      "word": "弱い",
+      "reading": "よわい",
+      "meaning": "약하다",
+      "example": "<ruby>体<rt>からだ</rt></ruby>が<ruby>弱<rt>よわ</rt></ruby>いです。",
+      "example_meaning": "몸이 약합니다."
     },
     {
-      "id": 264,
+      "id": 253,
       "level": "N5",
-      "word": "ある",
-      "reading": "ある",
-      "meaning": "있다(사물)",
-      "example": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>があります。",
-      "example_meaning": "책상 위에 책이 있습니다."
+      "word": "走る",
+      "reading": "はしる",
+      "meaning": "달리다",
+      "example": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>走<rt>はし</rt></ruby>ります。",
+      "example_meaning": "매일 아침 달립니다."
     },
     {
-      "id": 604,
+      "id": 807,
       "level": "N4",
-      "word": "最近",
-      "reading": "さいきん",
-      "meaning": "최근",
-      "example": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>忙<rt>いそが</rt></ruby>しいです。",
-      "example_meaning": "최근에 바쁩니다."
+      "word": "まず",
+      "reading": "まず",
+      "meaning": "우선, 먼저",
+      "example": "まず<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>います。",
+      "example_meaning": "우선 손을 씻습니다."
     }
   ]
 }
