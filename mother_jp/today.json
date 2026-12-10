@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "words": [
     {
-      "id": 193,
+      "id": 200,
       "level": "N5",
-      "word": "弱い",
-      "reading": "よわい",
-      "meaning": "약하다",
-      "example": "<ruby>体<rt>からだ</rt></ruby>が<ruby>弱<rt>よわ</rt></ruby>いです。",
-      "example_meaning": "몸이 약합니다."
+      "word": "若い",
+      "reading": "わかい",
+      "meaning": "젊다",
+      "example": "<ruby>母<rt>はは</rt></ruby>はまだ<ruby>若<rt>わか</rt></ruby>いです。",
+      "example_meaning": "어머니는 아직 젊으십니다."
     },
     {
-      "id": 253,
+      "id": 255,
       "level": "N5",
-      "word": "走る",
-      "reading": "はしる",
-      "meaning": "달리다",
-      "example": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>走<rt>はし</rt></ruby>ります。",
-      "example_meaning": "매일 아침 달립니다."
+      "word": "飛ぶ",
+      "reading": "とぶ",
+      "meaning": "날다",
+      "example": "<ruby>鳥<rt>とり</rt></ruby>が<ruby>飛<rt>と</rt></ruby>んでいます。",
+      "example_meaning": "새가 날고 있습니다."
     },
     {
-      "id": 807,
+      "id": 575,
       "level": "N4",
-      "word": "まず",
-      "reading": "まず",
-      "meaning": "우선, 먼저",
-      "example": "まず<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>います。",
-      "example_meaning": "우선 손을 씻습니다."
+      "word": "肩",
+      "reading": "かた",
+      "meaning": "어깨",
+      "example": "<ruby>肩<rt>かた</rt></ruby>がこります。",
+      "example_meaning": "어깨가 결립니다."
     }
   ]
 }
