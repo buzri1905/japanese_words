@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "words": [
     {
-      "id": 200,
+      "id": 160,
       "level": "N5",
-      "word": "若い",
-      "reading": "わかい",
-      "meaning": "젊다",
-      "example": "<ruby>母<rt>はは</rt></ruby>はまだ<ruby>若<rt>わか</rt></ruby>いです。",
-      "example_meaning": "어머니는 아직 젊으십니다."
+      "word": "それ",
+      "reading": "それ",
+      "meaning": "그것",
+      "example": "それをください。",
+      "example_meaning": "그거 주세요."
     },
     {
-      "id": 255,
+      "id": 198,
       "level": "N5",
-      "word": "飛ぶ",
-      "reading": "とぶ",
-      "meaning": "날다",
-      "example": "<ruby>鳥<rt>とり</rt></ruby>が<ruby>飛<rt>と</rt></ruby>んでいます。",
-      "example_meaning": "새가 날고 있습니다."
+      "word": "忙しい",
+      "reading": "いそがしい",
+      "meaning": "바쁘다",
+      "example": "<ruby>今<rt>いま</rt></ruby><ruby>忙<rt>いそが</rt></ruby>しいです。",
+      "example_meaning": "지금 바쁩니다."
     },
     {
-      "id": 575,
+      "id": 499,
       "level": "N4",
-      "word": "肩",
-      "reading": "かた",
-      "meaning": "어깨",
-      "example": "<ruby>肩<rt>かた</rt></ruby>がこります。",
-      "example_meaning": "어깨가 결립니다."
+      "word": "下がる",
+      "reading": "さがる",
+      "meaning": "내려가다",
+      "example": "<ruby>気温<rt>きおん</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がりました。",
+      "example_meaning": "기온이 내려갔습니다."
     }
   ]
 }
