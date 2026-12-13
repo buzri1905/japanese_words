@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "words": [
     {
-      "id": 190,
+      "id": 347,
       "level": "N5",
-      "word": "重い",
-      "reading": "おもい",
-      "meaning": "무겁다",
-      "example": "<ruby>鞄<rt>かばん</rt></ruby>が<ruby>重<rt>おも</rt></ruby>いです。",
-      "example_meaning": "가방이 무겁습니다."
+      "word": "タクシー",
+      "reading": "タクシー",
+      "meaning": "택시",
+      "example": "タクシーを<ruby>呼<rt>よ</rt></ruby>びます。",
+      "example_meaning": "택시를 부릅니다."
     },
     {
-      "id": 232,
+      "id": 321,
       "level": "N5",
-      "word": "大丈夫",
-      "reading": "だいじょうぶ",
-      "meaning": "괜찮다",
-      "example": "もう<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。",
-      "example_meaning": "이제 괜찮습니다."
+      "word": "図書館",
+      "reading": "としょかん",
+      "meaning": "도서관",
+      "example": "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+      "example_meaning": "도서관에서 공부합니다."
     },
     {
-      "id": 531,
+      "id": 749,
       "level": "N4",
-      "word": "違う",
-      "reading": "ちがう",
-      "meaning": "다르다, 틀리다",
-      "example": "<ruby>意見<rt>いけん</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>います。",
-      "example_meaning": "의견이 다릅니다."
+      "word": "火事",
+      "reading": "かじ",
+      "meaning": "화재",
+      "example": "<ruby>火事<rt>かじ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+      "example_meaning": "화재에 주의하세요."
     }
   ]
 }

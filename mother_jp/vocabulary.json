@@ -3208,7 +3208,7 @@
       "meaning": "도서관",
       "example": "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>します。",
       "example_meaning": "도서관에서 공부합니다.",
-      "used_date": null
+      "used_date": "2026-12-13"
     },
     {
       "id": 322,
@@ -3468,7 +3468,7 @@
       "meaning": "택시",
       "example": "タクシーを<ruby>呼<rt>よ</rt></ruby>びます。",
       "example_meaning": "택시를 부릅니다.",
-      "used_date": null
+      "used_date": "2026-12-13"
     },
     {
       "id": 348,
@@ -7488,7 +7488,7 @@
       "meaning": "화재",
       "example": "<ruby>火事<rt>かじ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
       "example_meaning": "화재에 주의하세요.",
-      "used_date": null
+      "used_date": "2026-12-13"
     },
     {
       "id": 750,
