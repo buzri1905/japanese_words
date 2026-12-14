@@ -1738,7 +1738,7 @@
       "meaning": "근처",
       "example": "<ruby>家<rt>いえ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに<ruby>公園<rt>こうえん</rt></ruby>があります。",
       "example_meaning": "집 근처에 공원이 있습니다.",
-      "used_date": null
+      "used_date": "2026-12-14"
     },
     {
       "id": 175,
@@ -3278,7 +3278,7 @@
       "meaning": "카페, 찻집",
       "example": "<ruby>喫茶店<rt>きっさてん</rt></ruby>で<ruby>会<rt>あ</rt></ruby>いましょう。",
       "example_meaning": "카페에서 만납시다.",
-      "used_date": null
+      "used_date": "2026-12-14"
     },
     {
       "id": 329,
@@ -4568,7 +4568,7 @@
       "meaning": "계산하다",
       "example": "<ruby>値段<rt>ねだん</rt></ruby>を<ruby>計算<rt>けいさん</rt></ruby>します。",
       "example_meaning": "가격을 계산합니다.",
-      "used_date": null
+      "used_date": "2026-12-14"
     },
     {
       "id": 458,
