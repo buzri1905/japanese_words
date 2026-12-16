@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "words": [
     {
-      "id": 337,
+      "id": 182,
       "level": "N5",
-      "word": "窓",
-      "reading": "まど",
-      "meaning": "창문",
-      "example": "<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けます。",
-      "example_meaning": "창문을 엽니다."
+      "word": "良い",
+      "reading": "よい",
+      "meaning": "좋다",
+      "example": "<ruby>気分<rt>きぶん</rt></ruby>が<ruby>良<rt>よ</rt></ruby>いです。",
+      "example_meaning": "기분이 좋습니다."
     },
     {
-      "id": 203,
+      "id": 78,
       "level": "N5",
-      "word": "広い",
-      "reading": "ひろい",
-      "meaning": "넓다",
-      "example": "<ruby>広<rt>ひろ</rt></ruby>い<ruby>家<rt>いえ</rt></ruby>に<ruby>住<rt>す</rt></ruby>みたいです。",
-      "example_meaning": "넓은 집에 살고 싶습니다."
+      "word": "夜",
+      "reading": "よる",
+      "meaning": "밤",
+      "example": "<ruby>夜<rt>よる</rt></ruby><ruby>空<rt>ぞら</rt></ruby>がきれいです。",
+      "example_meaning": "밤하늘이 예쁩니다."
     },
     {
-      "id": 863,
+      "id": 697,
       "level": "N4",
-      "word": "踊り",
-      "reading": "おどり",
-      "meaning": "춤",
-      "example": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>踊<rt>おど</rt></ruby>りを<ruby>習<rt>なら</rt></ruby>います。",
-      "example_meaning": "일본 춤을 배웁니다."
+      "word": "環境",
+      "reading": "かんきょう",
+      "meaning": "환경",
+      "example": "<ruby>環境<rt>かんきょう</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>にします。",
+      "example_meaning": "환경을 소중히 합니다."
     }
   ]
 }
