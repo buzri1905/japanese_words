@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "words": [
     {
-      "id": 72,
+      "id": 337,
       "level": "N5",
-      "word": "千",
-      "reading": "せん",
-      "meaning": "1000",
-      "example": "<ruby>千<rt>せん</rt></ruby><ruby>円<rt>えん</rt></ruby><ruby>貸<rt>か</rt></ruby>してください。",
-      "example_meaning": "1000엔 빌려주세요."
+      "word": "窓",
+      "reading": "まど",
+      "meaning": "창문",
+      "example": "<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けます。",
+      "example_meaning": "창문을 엽니다."
     },
     {
-      "id": 291,
+      "id": 203,
       "level": "N5",
-      "word": "降る",
-      "reading": "ふる",
-      "meaning": "(비/눈) 내리다",
-      "example": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っています。",
-      "example_meaning": "비가 내리고 있습니다."
+      "word": "広い",
+      "reading": "ひろい",
+      "meaning": "넓다",
+      "example": "<ruby>広<rt>ひろ</rt></ruby>い<ruby>家<rt>いえ</rt></ruby>に<ruby>住<rt>す</rt></ruby>みたいです。",
+      "example_meaning": "넓은 집에 살고 싶습니다."
     },
     {
-      "id": 820,
+      "id": 863,
       "level": "N4",
-      "word": "だんだん",
-      "reading": "だんだん",
-      "meaning": "점점",
-      "example": "だんだん<ruby>寒<rt>さむ</rt></ruby>くなります。",
-      "example_meaning": "점점 추워집니다."
+      "word": "踊り",
+      "reading": "おどり",
+      "meaning": "춤",
+      "example": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>踊<rt>おど</rt></ruby>りを<ruby>習<rt>なら</rt></ruby>います。",
+      "example_meaning": "일본 춤을 배웁니다."
     }
   ]
 }
