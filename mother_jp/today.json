@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "words": [
     {
-      "id": 182,
+      "id": 386,
       "level": "N5",
-      "word": "良い",
-      "reading": "よい",
-      "meaning": "좋다",
-      "example": "<ruby>気分<rt>きぶん</rt></ruby>が<ruby>良<rt>よ</rt></ruby>いです。",
-      "example_meaning": "기분이 좋습니다."
+      "word": "言葉",
+      "reading": "ことば",
+      "meaning": "말, 단어",
+      "example": "やさしい<ruby>言葉<rt>ことば</rt></ruby>です。",
+      "example_meaning": "쉬운 단어입니다."
     },
     {
-      "id": 78,
+      "id": 96,
       "level": "N5",
-      "word": "夜",
-      "reading": "よる",
-      "meaning": "밤",
-      "example": "<ruby>夜<rt>よる</rt></ruby><ruby>空<rt>ぞら</rt></ruby>がきれいです。",
-      "example_meaning": "밤하늘이 예쁩니다."
+      "word": "月曜日",
+      "reading": "げつようび",
+      "meaning": "월요일",
+      "example": "<ruby>月曜日<rt>げつようび</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まります。",
+      "example_meaning": "월요일부터 시작합니다."
     },
     {
-      "id": 697,
+      "id": 556,
       "level": "N4",
-      "word": "環境",
-      "reading": "かんきょう",
-      "meaning": "환경",
-      "example": "<ruby>環境<rt>かんきょう</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>にします。",
-      "example_meaning": "환경을 소중히 합니다."
+      "word": "出張する",
+      "reading": "しゅっちょうする",
+      "meaning": "출장가다",
+      "example": "<ruby>来週<rt>らいしゅう</rt></ruby><ruby>東京<rt>とうきょう</rt></ruby>に<ruby>出張<rt>しゅっちょう</rt></ruby>します。",
+      "example_meaning": "다음 주에 도쿄로 출장갑니다."
     }
   ]
 }
