@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "words": [
     {
-      "id": 386,
+      "id": 164,
       "level": "N5",
-      "word": "言葉",
-      "reading": "ことば",
-      "meaning": "말, 단어",
-      "example": "やさしい<ruby>言葉<rt>ことば</rt></ruby>です。",
-      "example_meaning": "쉬운 단어입니다."
+      "word": "あそこ",
+      "reading": "あそこ",
+      "meaning": "저기",
+      "example": "あそこにいる<ruby>人<rt>ひと</rt></ruby>です。",
+      "example_meaning": "저기 있는 사람이에요."
     },
     {
-      "id": 96,
+      "id": 399,
       "level": "N5",
-      "word": "月曜日",
-      "reading": "げつようび",
-      "meaning": "월요일",
-      "example": "<ruby>月曜日<rt>げつようび</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まります。",
-      "example_meaning": "월요일부터 시작합니다."
+      "word": "ごめんなさい",
+      "reading": "ごめんなさい",
+      "meaning": "미안합니다",
+      "example": "<ruby>遅<rt>おく</rt></ruby>れてごめんなさい。",
+      "example_meaning": "늦어서 미안합니다."
     },
     {
-      "id": 556,
+      "id": 712,
       "level": "N4",
-      "word": "出張する",
-      "reading": "しゅっちょうする",
-      "meaning": "출장가다",
-      "example": "<ruby>来週<rt>らいしゅう</rt></ruby><ruby>東京<rt>とうきょう</rt></ruby>に<ruby>出張<rt>しゅっちょう</rt></ruby>します。",
-      "example_meaning": "다음 주에 도쿄로 출장갑니다."
+      "word": "会議",
+      "reading": "かいぎ",
+      "meaning": "회의",
+      "example": "<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>します。",
+      "example_meaning": "회의에 참가합니다."
     }
   ]
 }
