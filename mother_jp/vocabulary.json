@@ -1558,7 +1558,7 @@
       "meaning": "당신, 너",
       "example": "あなたはどこから<ruby>来<rt>き</rt></ruby>ましたか。",
       "example_meaning": "당신은 어디에서 왔어요?",
-      "used_date": null
+      "used_date": "2026-12-20"
     },
     {
       "id": 157,
@@ -1988,7 +1988,7 @@
       "meaning": "아프다",
       "example": "お<ruby>腹<rt>なか</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いです。",
       "example_meaning": "배가 아픕니다.",
-      "used_date": null
+      "used_date": "2026-12-20"
     },
     {
       "id": 200,
@@ -6538,7 +6538,7 @@
       "meaning": "연못",
       "example": "<ruby>池<rt>いけ</rt></ruby>に<ruby>魚<rt>さかな</rt></ruby>がいます。",
       "example_meaning": "연못에 물고기가 있습니다.",
-      "used_date": null
+      "used_date": "2026-12-20"
     },
     {
       "id": 655,

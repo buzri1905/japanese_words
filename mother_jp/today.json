@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "words": [
     {
-      "id": 164,
+      "id": 156,
       "level": "N5",
-      "word": "あそこ",
-      "reading": "あそこ",
-      "meaning": "저기",
-      "example": "あそこにいる<ruby>人<rt>ひと</rt></ruby>です。",
-      "example_meaning": "저기 있는 사람이에요."
+      "word": "あなた",
+      "reading": "あなた",
+      "meaning": "당신, 너",
+      "example": "あなたはどこから<ruby>来<rt>き</rt></ruby>ましたか。",
+      "example_meaning": "당신은 어디에서 왔어요?"
     },
     {
-      "id": 399,
+      "id": 199,
       "level": "N5",
-      "word": "ごめんなさい",
-      "reading": "ごめんなさい",
-      "meaning": "미안합니다",
-      "example": "<ruby>遅<rt>おく</rt></ruby>れてごめんなさい。",
-      "example_meaning": "늦어서 미안합니다."
+      "word": "痛い",
+      "reading": "いたい",
+      "meaning": "아프다",
+      "example": "お<ruby>腹<rt>なか</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いです。",
+      "example_meaning": "배가 아픕니다."
     },
     {
-      "id": 712,
+      "id": 654,
       "level": "N4",
-      "word": "会議",
-      "reading": "かいぎ",
-      "meaning": "회의",
-      "example": "<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>します。",
-      "example_meaning": "회의에 참가합니다."
+      "word": "池",
+      "reading": "いけ",
+      "meaning": "연못",
+      "example": "<ruby>池<rt>いけ</rt></ruby>に<ruby>魚<rt>さかな</rt></ruby>がいます。",
+      "example_meaning": "연못에 물고기가 있습니다."
     }
   ]
 }
