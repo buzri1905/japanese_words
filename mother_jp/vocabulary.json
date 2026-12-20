@@ -2468,7 +2468,7 @@
       "meaning": "돌려주다",
       "example": "<ruby>本<rt>ほん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>します。",
       "example_meaning": "책을 돌려줍니다.",
-      "used_date": null
+      "used_date": "2026-12-21"
     },
     {
       "id": 248,
@@ -3598,7 +3598,7 @@
       "meaning": "열쇠",
       "example": "<ruby>鍵<rt>かぎ</rt></ruby>がありません。",
       "example_meaning": "열쇠가 없습니다.",
-      "used_date": null
+      "used_date": "2026-12-21"
     },
     {
       "id": 361,
@@ -7298,7 +7298,7 @@
       "meaning": "길",
       "example": "<ruby>道<rt>みち</rt></ruby>が<ruby>狭<rt>せま</rt></ruby>いです。",
       "example_meaning": "길이 좁습니다.",
-      "used_date": null
+      "used_date": "2026-12-21"
     },
     {
       "id": 731,

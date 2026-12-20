@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "words": [
     {
-      "id": 156,
+      "id": 360,
       "level": "N5",
-      "word": "あなた",
-      "reading": "あなた",
-      "meaning": "당신, 너",
-      "example": "あなたはどこから<ruby>来<rt>き</rt></ruby>ましたか。",
-      "example_meaning": "당신은 어디에서 왔어요?"
+      "word": "鍵",
+      "reading": "かぎ",
+      "meaning": "열쇠",
+      "example": "<ruby>鍵<rt>かぎ</rt></ruby>がありません。",
+      "example_meaning": "열쇠가 없습니다."
     },
     {
-      "id": 199,
+      "id": 247,
       "level": "N5",
-      "word": "痛い",
-      "reading": "いたい",
-      "meaning": "아프다",
-      "example": "お<ruby>腹<rt>なか</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いです。",
-      "example_meaning": "배가 아픕니다."
+      "word": "返す",
+      "reading": "かえす",
+      "meaning": "돌려주다",
+      "example": "<ruby>本<rt>ほん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>します。",
+      "example_meaning": "책을 돌려줍니다."
     },
     {
-      "id": 654,
+      "id": 730,
       "level": "N4",
-      "word": "池",
-      "reading": "いけ",
-      "meaning": "연못",
-      "example": "<ruby>池<rt>いけ</rt></ruby>に<ruby>魚<rt>さかな</rt></ruby>がいます。",
-      "example_meaning": "연못에 물고기가 있습니다."
+      "word": "道",
+      "reading": "みち",
+      "meaning": "길",
+      "example": "<ruby>道<rt>みち</rt></ruby>が<ruby>狭<rt>せま</rt></ruby>いです。",
+      "example_meaning": "길이 좁습니다."
     }
   ]
 }
