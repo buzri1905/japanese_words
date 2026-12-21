@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "words": [
     {
-      "id": 360,
+      "id": 346,
       "level": "N5",
-      "word": "鍵",
-      "reading": "かぎ",
-      "meaning": "열쇠",
-      "example": "<ruby>鍵<rt>かぎ</rt></ruby>がありません。",
-      "example_meaning": "열쇠가 없습니다."
+      "word": "バス",
+      "reading": "バス",
+      "meaning": "버스",
+      "example": "バスで<ruby>行<rt>い</rt></ruby>きます。",
+      "example_meaning": "버스로 갑니다."
     },
     {
-      "id": 247,
+      "id": 40,
       "level": "N5",
-      "word": "返す",
-      "reading": "かえす",
-      "meaning": "돌려주다",
-      "example": "<ruby>本<rt>ほん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>します。",
-      "example_meaning": "책을 돌려줍니다."
+      "word": "おいしい",
+      "reading": "おいしい",
+      "meaning": "맛있다",
+      "example": "このケーキはおいしいです。",
+      "example_meaning": "이 케이크는 맛있습니다."
     },
     {
-      "id": 730,
+      "id": 437,
       "level": "N4",
-      "word": "道",
-      "reading": "みち",
-      "meaning": "길",
-      "example": "<ruby>道<rt>みち</rt></ruby>が<ruby>狭<rt>せま</rt></ruby>いです。",
-      "example_meaning": "길이 좁습니다."
+      "word": "育てる",
+      "reading": "そだてる",
+      "meaning": "기르다, 키우다",
+      "example": "<ruby>子供<rt>こども</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てます。",
+      "example_meaning": "아이를 키웁니다."
     }
   ]
 }
