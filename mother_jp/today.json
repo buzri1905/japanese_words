@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "words": [
     {
-      "id": 346,
+      "id": 238,
       "level": "N5",
-      "word": "バス",
-      "reading": "バス",
-      "meaning": "버스",
-      "example": "バスで<ruby>行<rt>い</rt></ruby>きます。",
-      "example_meaning": "버스로 갑니다."
+      "word": "入れる",
+      "reading": "いれる",
+      "meaning": "넣다",
+      "example": "<ruby>砂糖<rt>さとう</rt></ruby>を<ruby>入<rt>い</rt></ruby>れます。",
+      "example_meaning": "설탕을 넣습니다."
     },
     {
-      "id": 40,
+      "id": 230,
       "level": "N5",
-      "word": "おいしい",
-      "reading": "おいしい",
-      "meaning": "맛있다",
-      "example": "このケーキはおいしいです。",
-      "example_meaning": "이 케이크는 맛있습니다."
+      "word": "同じ",
+      "reading": "おなじ",
+      "meaning": "같다",
+      "example": "<ruby>同<rt>おな</rt></ruby>じ<ruby>学校<rt>がっこう</rt></ruby>です。",
+      "example_meaning": "같은 학교입니다."
     },
     {
-      "id": 437,
+      "id": 836,
       "level": "N4",
-      "word": "育てる",
-      "reading": "そだてる",
-      "meaning": "기르다, 키우다",
-      "example": "<ruby>子供<rt>こども</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てます。",
-      "example_meaning": "아이를 키웁니다."
+      "word": "ちょうど",
+      "reading": "ちょうど",
+      "meaning": "딱, 정확히",
+      "example": "<ruby>今<rt>いま</rt></ruby>ちょうど<ruby>三時<rt>さんじ</rt></ruby>です。",
+      "example_meaning": "지금 딱 3시입니다."
     }
   ]
 }
