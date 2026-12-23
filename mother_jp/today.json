@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "words": [
     {
-      "id": 238,
+      "id": 107,
       "level": "N5",
-      "word": "入れる",
-      "reading": "いれる",
-      "meaning": "넣다",
-      "example": "<ruby>砂糖<rt>さとう</rt></ruby>を<ruby>入<rt>い</rt></ruby>れます。",
-      "example_meaning": "설탕을 넣습니다."
+      "word": "冬",
+      "reading": "ふゆ",
+      "meaning": "겨울",
+      "example": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ります。",
+      "example_meaning": "겨울은 눈이 내립니다."
     },
     {
-      "id": 230,
+      "id": 145,
       "level": "N5",
-      "word": "同じ",
-      "reading": "おなじ",
-      "meaning": "같다",
-      "example": "<ruby>同<rt>おな</rt></ruby>じ<ruby>学校<rt>がっこう</rt></ruby>です。",
-      "example_meaning": "같은 학교입니다."
+      "word": "何",
+      "reading": "なに",
+      "meaning": "무엇",
+      "example": "これは<ruby>何<rt>なに</rt></ruby>ですか。",
+      "example_meaning": "이것은 무엇입니까?"
     },
     {
-      "id": 836,
+      "id": 670,
       "level": "N4",
-      "word": "ちょうど",
-      "reading": "ちょうど",
-      "meaning": "딱, 정확히",
-      "example": "<ruby>今<rt>いま</rt></ruby>ちょうど<ruby>三時<rt>さんじ</rt></ruby>です。",
-      "example_meaning": "지금 딱 3시입니다."
+      "word": "物",
+      "reading": "もの",
+      "meaning": "것, 물건",
+      "example": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>物<rt>もの</rt></ruby>です。",
+      "example_meaning": "소중한 물건입니다."
     }
   ]
 }

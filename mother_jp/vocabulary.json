@@ -1068,7 +1068,7 @@
       "meaning": "겨울",
       "example": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ります。",
       "example_meaning": "겨울은 눈이 내립니다.",
-      "used_date": null
+      "used_date": "2026-12-24"
     },
     {
       "id": 108,
@@ -1448,7 +1448,7 @@
       "meaning": "무엇",
       "example": "これは<ruby>何<rt>なに</rt></ruby>ですか。",
       "example_meaning": "이것은 무엇입니까?",
-      "used_date": null
+      "used_date": "2026-12-24"
     },
     {
       "id": 146,
@@ -6698,7 +6698,7 @@
       "meaning": "것, 물건",
       "example": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>物<rt>もの</rt></ruby>です。",
       "example_meaning": "소중한 물건입니다.",
-      "used_date": null
+      "used_date": "2026-12-24"
     },
     {
       "id": 671,
