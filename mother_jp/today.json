@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "words": [
     {
-      "id": 107,
+      "id": 155,
       "level": "N5",
-      "word": "冬",
-      "reading": "ふゆ",
-      "meaning": "겨울",
-      "example": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ります。",
-      "example_meaning": "겨울은 눈이 내립니다."
+      "word": "私",
+      "reading": "わたし",
+      "meaning": "나, 저",
+      "example": "<ruby>私<rt>わたし</rt></ruby>は<ruby>韓国人<rt>かんこくじん</rt></ruby>です。",
+      "example_meaning": "저는 한국인입니다."
     },
     {
-      "id": 145,
+      "id": 308,
       "level": "N5",
-      "word": "何",
-      "reading": "なに",
-      "meaning": "무엇",
-      "example": "これは<ruby>何<rt>なに</rt></ruby>ですか。",
-      "example_meaning": "이것은 무엇입니까?"
+      "word": "パン",
+      "reading": "パン",
+      "meaning": "빵",
+      "example": "<ruby>朝<rt>あさ</rt></ruby>パンを<ruby>食<rt>た</rt></ruby>べました。",
+      "example_meaning": "아침에 빵을 먹었습니다."
     },
     {
-      "id": 670,
+      "id": 492,
       "level": "N4",
-      "word": "物",
-      "reading": "もの",
-      "meaning": "것, 물건",
-      "example": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>物<rt>もの</rt></ruby>です。",
-      "example_meaning": "소중한 물건입니다."
+      "word": "加える",
+      "reading": "くわえる",
+      "meaning": "더하다, 추가하다",
+      "example": "<ruby>水<rt>みず</rt></ruby>を<ruby>加<rt>くわ</rt></ruby>えます。",
+      "example_meaning": "물을 더합니다."
     }
   ]
 }
