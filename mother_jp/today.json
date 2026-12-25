@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "words": [
     {
-      "id": 155,
+      "id": 252,
       "level": "N5",
-      "word": "私",
-      "reading": "わたし",
-      "meaning": "나, 저",
-      "example": "<ruby>私<rt>わたし</rt></ruby>は<ruby>韓国人<rt>かんこくじん</rt></ruby>です。",
-      "example_meaning": "저는 한국인입니다."
+      "word": "切る",
+      "reading": "きる",
+      "meaning": "자르다",
+      "example": "<ruby>野菜<rt>やさい</rt></ruby>を<ruby>切<rt>き</rt></ruby>ります。",
+      "example_meaning": "채소를 자릅니다."
     },
     {
-      "id": 308,
+      "id": 146,
       "level": "N5",
-      "word": "パン",
-      "reading": "パン",
-      "meaning": "빵",
-      "example": "<ruby>朝<rt>あさ</rt></ruby>パンを<ruby>食<rt>た</rt></ruby>べました。",
-      "example_meaning": "아침에 빵을 먹었습니다."
+      "word": "誰",
+      "reading": "だれ",
+      "meaning": "누구",
+      "example": "あの<ruby>人<rt>ひと</rt></ruby>は<ruby>誰<rt>だれ</rt></ruby>ですか。",
+      "example_meaning": "저 사람은 누구예요?"
     },
     {
-      "id": 492,
+      "id": 478,
       "level": "N4",
-      "word": "加える",
-      "reading": "くわえる",
-      "meaning": "더하다, 추가하다",
-      "example": "<ruby>水<rt>みず</rt></ruby>を<ruby>加<rt>くわ</rt></ruby>えます。",
-      "example_meaning": "물을 더합니다."
+      "word": "飾る",
+      "reading": "かざる",
+      "meaning": "장식하다",
+      "example": "<ruby>部屋<rt>へや</rt></ruby>を<ruby>花<rt>はな</rt></ruby>で<ruby>飾<rt>かざ</rt></ruby>ります。",
+      "example_meaning": "방을 꽃으로 장식합니다."
     }
   ]
 }
