@@ -978,7 +978,7 @@
       "meaning": "수요일",
       "example": "<ruby>水曜日<rt>すいようび</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みです。",
       "example_meaning": "수요일은 쉬는 날입니다.",
-      "used_date": null
+      "used_date": "2026-12-28"
     },
     {
       "id": 99,
@@ -2308,7 +2308,7 @@
       "meaning": "유명하다",
       "example": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>です。",
       "example_meaning": "이 가게는 유명합니다.",
-      "used_date": null
+      "used_date": "2026-12-28"
     },
     {
       "id": 232,
@@ -6688,7 +6688,7 @@
       "meaning": "도구",
       "example": "<ruby>道具<rt>どうぐ</rt></ruby>を<ruby>準備<rt>じゅんび</rt></ruby>します。",
       "example_meaning": "도구를 준비합니다.",
-      "used_date": null
+      "used_date": "2026-12-28"
     },
     {
       "id": 670,

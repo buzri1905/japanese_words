@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "words": [
     {
-      "id": 305,
+      "id": 231,
       "level": "N5",
-      "word": "卵",
-      "reading": "たまご",
-      "meaning": "달걀",
-      "example": "<ruby>卵<rt>たまご</rt></ruby>を<ruby>三<rt>みっ</rt></ruby>つ<ruby>買<rt>か</rt></ruby>いました。",
-      "example_meaning": "달걀을 세 개 샀습니다."
+      "word": "有名",
+      "reading": "ゆうめい",
+      "meaning": "유명하다",
+      "example": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>です。",
+      "example_meaning": "이 가게는 유명합니다."
     },
     {
-      "id": 287,
+      "id": 98,
       "level": "N5",
-      "word": "料理する",
-      "reading": "りょうりする",
-      "meaning": "요리하다",
-      "example": "<ruby>夕飯<rt>ゆうはん</rt></ruby>を<ruby>料理<rt>りょうり</rt></ruby>します。",
-      "example_meaning": "저녁을 요리합니다."
+      "word": "水曜日",
+      "reading": "すいようび",
+      "meaning": "수요일",
+      "example": "<ruby>水曜日<rt>すいようび</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みです。",
+      "example_meaning": "수요일은 쉬는 날입니다."
     },
     {
-      "id": 563,
+      "id": 669,
       "level": "N4",
-      "word": "移る",
-      "reading": "うつる",
-      "meaning": "옮기다, 이동하다",
-      "example": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>家<rt>いえ</rt></ruby>に<ruby>移<rt>うつ</rt></ruby>りました。",
-      "example_meaning": "새집으로 옮겼습니다."
+      "word": "道具",
+      "reading": "どうぐ",
+      "meaning": "도구",
+      "example": "<ruby>道具<rt>どうぐ</rt></ruby>を<ruby>準備<rt>じゅんび</rt></ruby>します。",
+      "example_meaning": "도구를 준비합니다."
     }
   ]
 }
