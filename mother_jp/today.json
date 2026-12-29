@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "words": [
     {
-      "id": 231,
+      "id": 422,
       "level": "N5",
-      "word": "有名",
-      "reading": "ゆうめい",
-      "meaning": "유명하다",
-      "example": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>です。",
-      "example_meaning": "이 가게는 유명합니다."
+      "word": "一人",
+      "reading": "ひとり",
+      "meaning": "한 명, 혼자",
+      "example": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>住<rt>す</rt></ruby>んでいます。",
+      "example_meaning": "혼자 살고 있습니다."
     },
     {
-      "id": 98,
+      "id": 367,
       "level": "N5",
-      "word": "水曜日",
-      "reading": "すいようび",
-      "meaning": "수요일",
-      "example": "<ruby>水曜日<rt>すいようび</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みです。",
-      "example_meaning": "수요일은 쉬는 날입니다."
+      "word": "靴",
+      "reading": "くつ",
+      "meaning": "신발, 구두",
+      "example": "<ruby>靴<rt>くつ</rt></ruby>を<ruby>履<rt>は</rt></ruby>きます。",
+      "example_meaning": "신발을 신습니다."
     },
     {
-      "id": 669,
+      "id": 491,
       "level": "N4",
-      "word": "道具",
-      "reading": "どうぐ",
-      "meaning": "도구",
-      "example": "<ruby>道具<rt>どうぐ</rt></ruby>を<ruby>準備<rt>じゅんび</rt></ruby>します。",
-      "example_meaning": "도구를 준비합니다."
+      "word": "混ぜる",
+      "reading": "まぜる",
+      "meaning": "섞다",
+      "example": "<ruby>砂糖<rt>さとう</rt></ruby>と<ruby>塩<rt>しお</rt></ruby>を<ruby>混<rt>ま</rt></ruby>ぜます。",
+      "example_meaning": "설탕과 소금을 섞습니다."
     }
   ]
 }
