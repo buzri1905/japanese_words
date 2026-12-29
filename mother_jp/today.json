@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "words": [
     {
-      "id": 422,
+      "id": 187,
       "level": "N5",
-      "word": "一人",
-      "reading": "ひとり",
-      "meaning": "한 명, 혼자",
-      "example": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>住<rt>す</rt></ruby>んでいます。",
-      "example_meaning": "혼자 살고 있습니다."
+      "word": "遅い",
+      "reading": "おそい",
+      "meaning": "늦다, 느리다",
+      "example": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おそ</rt></ruby>いです。",
+      "example_meaning": "전철이 느립니다."
     },
     {
-      "id": 367,
+      "id": 91,
       "level": "N5",
-      "word": "靴",
-      "reading": "くつ",
-      "meaning": "신발, 구두",
-      "example": "<ruby>靴<rt>くつ</rt></ruby>を<ruby>履<rt>は</rt></ruby>きます。",
-      "example_meaning": "신발을 신습니다."
+      "word": "来月",
+      "reading": "らいげつ",
+      "meaning": "다음 달",
+      "example": "<ruby>来月<rt>らいげつ</rt></ruby><ruby>旅行<rt>りょこう</rt></ruby>します。",
+      "example_meaning": "다음 달에 여행합니다."
     },
     {
-      "id": 491,
+      "id": 507,
       "level": "N4",
-      "word": "混ぜる",
-      "reading": "まぜる",
-      "meaning": "섞다",
-      "example": "<ruby>砂糖<rt>さとう</rt></ruby>と<ruby>塩<rt>しお</rt></ruby>を<ruby>混<rt>ま</rt></ruby>ぜます。",
-      "example_meaning": "설탕과 소금을 섞습니다."
+      "word": "訪ねる",
+      "reading": "たずねる",
+      "meaning": "방문하다",
+      "example": "<ruby>先生<rt>せんせい</rt></ruby>を<ruby>訪<rt>たず</rt></ruby>ねます。",
+      "example_meaning": "선생님을 방문합니다."
     }
   ]
 }

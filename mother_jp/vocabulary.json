@@ -908,7 +908,7 @@
       "meaning": "다음 달",
       "example": "<ruby>来月<rt>らいげつ</rt></ruby><ruby>旅行<rt>りょこう</rt></ruby>します。",
       "example_meaning": "다음 달에 여행합니다.",
-      "used_date": null
+      "used_date": "2026-12-30"
     },
     {
       "id": 92,
@@ -1868,7 +1868,7 @@
       "meaning": "늦다, 느리다",
       "example": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おそ</rt></ruby>いです。",
       "example_meaning": "전철이 느립니다.",
-      "used_date": null
+      "used_date": "2026-12-30"
     },
     {
       "id": 188,
@@ -5068,7 +5068,7 @@
       "meaning": "방문하다",
       "example": "<ruby>先生<rt>せんせい</rt></ruby>を<ruby>訪<rt>たず</rt></ruby>ねます。",
       "example_meaning": "선생님을 방문합니다.",
-      "used_date": null
+      "used_date": "2026-12-30"
     },
     {
       "id": 508,
