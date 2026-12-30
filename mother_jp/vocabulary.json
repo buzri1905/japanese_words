@@ -988,7 +988,7 @@
       "meaning": "목요일",
       "example": "<ruby>木曜日<rt>もくようび</rt></ruby>はピアノを<ruby>習<rt>なら</rt></ruby>います。",
       "example_meaning": "목요일에는 피아노를 배웁니다.",
-      "used_date": null
+      "used_date": "2026-12-31"
     },
     {
       "id": 100,
@@ -1298,7 +1298,7 @@
       "meaning": "귀",
       "example": "<ruby>耳<rt>みみ</rt></ruby>が<ruby>遠<rt>とお</rt></ruby>いです。",
       "example_meaning": "귀가 잘 안 들립니다.",
-      "used_date": null
+      "used_date": "2026-12-31"
     },
     {
       "id": 131,
@@ -7718,7 +7718,7 @@
       "meaning": "귀엽다",
       "example": "<ruby>赤<rt>あか</rt></ruby>ちゃんはかわいいです。",
       "example_meaning": "아기는 귀엽습니다.",
-      "used_date": null
+      "used_date": "2026-12-31"
     },
     {
       "id": 773,

@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "words": [
     {
-      "id": 187,
+      "id": 99,
       "level": "N5",
-      "word": "遅い",
-      "reading": "おそい",
-      "meaning": "늦다, 느리다",
-      "example": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おそ</rt></ruby>いです。",
-      "example_meaning": "전철이 느립니다."
+      "word": "木曜日",
+      "reading": "もくようび",
+      "meaning": "목요일",
+      "example": "<ruby>木曜日<rt>もくようび</rt></ruby>はピアノを<ruby>習<rt>なら</rt></ruby>います。",
+      "example_meaning": "목요일에는 피아노를 배웁니다."
     },
     {
-      "id": 91,
+      "id": 130,
       "level": "N5",
-      "word": "来月",
-      "reading": "らいげつ",
-      "meaning": "다음 달",
-      "example": "<ruby>来月<rt>らいげつ</rt></ruby><ruby>旅行<rt>りょこう</rt></ruby>します。",
-      "example_meaning": "다음 달에 여행합니다."
+      "word": "耳",
+      "reading": "みみ",
+      "meaning": "귀",
+      "example": "<ruby>耳<rt>みみ</rt></ruby>が<ruby>遠<rt>とお</rt></ruby>いです。",
+      "example_meaning": "귀가 잘 안 들립니다."
     },
     {
-      "id": 507,
+      "id": 772,
       "level": "N4",
-      "word": "訪ねる",
-      "reading": "たずねる",
-      "meaning": "방문하다",
-      "example": "<ruby>先生<rt>せんせい</rt></ruby>を<ruby>訪<rt>たず</rt></ruby>ねます。",
-      "example_meaning": "선생님을 방문합니다."
+      "word": "かわいい",
+      "reading": "かわいい",
+      "meaning": "귀엽다",
+      "example": "<ruby>赤<rt>あか</rt></ruby>ちゃんはかわいいです。",
+      "example_meaning": "아기는 귀엽습니다."
     }
   ]
 }
