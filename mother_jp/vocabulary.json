@@ -1438,7 +1438,7 @@
       "meaning": "색",
       "example": "どの<ruby>色<rt>いろ</rt></ruby>が<ruby>好<rt>す</rt></ruby>きですか。",
       "example_meaning": "어떤 색을 좋아해요?",
-      "used_date": null
+      "used_date": "2027-01-01"
     },
     {
       "id": 145,
@@ -2718,7 +2718,7 @@
       "meaning": "도착하다",
       "example": "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きました。",
       "example_meaning": "역에 도착했습니다.",
-      "used_date": null
+      "used_date": "2027-01-01"
     },
     {
       "id": 273,
@@ -6328,7 +6328,7 @@
       "meaning": "손주",
       "example": "<ruby>孫<rt>まご</rt></ruby>がかわいいです。",
       "example_meaning": "손주가 귀엽습니다.",
-      "used_date": null
+      "used_date": "2027-01-01"
     },
     {
       "id": 634,

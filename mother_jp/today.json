@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "words": [
     {
-      "id": 99,
+      "id": 272,
       "level": "N5",
-      "word": "木曜日",
-      "reading": "もくようび",
-      "meaning": "목요일",
-      "example": "<ruby>木曜日<rt>もくようび</rt></ruby>はピアノを<ruby>習<rt>なら</rt></ruby>います。",
-      "example_meaning": "목요일에는 피아노를 배웁니다."
+      "word": "着く",
+      "reading": "つく",
+      "meaning": "도착하다",
+      "example": "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きました。",
+      "example_meaning": "역에 도착했습니다."
     },
     {
-      "id": 130,
+      "id": 144,
       "level": "N5",
-      "word": "耳",
-      "reading": "みみ",
-      "meaning": "귀",
-      "example": "<ruby>耳<rt>みみ</rt></ruby>が<ruby>遠<rt>とお</rt></ruby>いです。",
-      "example_meaning": "귀가 잘 안 들립니다."
+      "word": "色",
+      "reading": "いろ",
+      "meaning": "색",
+      "example": "どの<ruby>色<rt>いろ</rt></ruby>が<ruby>好<rt>す</rt></ruby>きですか。",
+      "example_meaning": "어떤 색을 좋아해요?"
     },
     {
-      "id": 772,
+      "id": 633,
       "level": "N4",
-      "word": "かわいい",
-      "reading": "かわいい",
-      "meaning": "귀엽다",
-      "example": "<ruby>赤<rt>あか</rt></ruby>ちゃんはかわいいです。",
-      "example_meaning": "아기는 귀엽습니다."
+      "word": "孫",
+      "reading": "まご",
+      "meaning": "손주",
+      "example": "<ruby>孫<rt>まご</rt></ruby>がかわいいです。",
+      "example_meaning": "손주가 귀엽습니다."
     }
   ]
 }
