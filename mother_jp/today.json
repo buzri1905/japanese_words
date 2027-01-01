@@ -1,32 +1,32 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "words": [
     {
-      "id": 272,
+      "id": 234,
       "level": "N5",
-      "word": "着く",
-      "reading": "つく",
-      "meaning": "도착하다",
-      "example": "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きました。",
-      "example_meaning": "역에 도착했습니다."
+      "word": "開ける",
+      "reading": "あける",
+      "meaning": "열다",
+      "example": "<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けてください。",
+      "example_meaning": "창문을 열어 주세요."
     },
     {
-      "id": 144,
+      "id": 241,
       "level": "N5",
-      "word": "色",
-      "reading": "いろ",
-      "meaning": "색",
-      "example": "どの<ruby>色<rt>いろ</rt></ruby>が<ruby>好<rt>す</rt></ruby>きですか。",
-      "example_meaning": "어떤 색을 좋아해요?"
+      "word": "持つ",
+      "reading": "もつ",
+      "meaning": "들다, 가지다",
+      "example": "<ruby>鞄<rt>かばん</rt></ruby>を<ruby>持<rt>も</rt></ruby>ちます。",
+      "example_meaning": "가방을 듭니다."
     },
     {
-      "id": 633,
+      "id": 824,
       "level": "N4",
-      "word": "孫",
-      "reading": "まご",
-      "meaning": "손주",
-      "example": "<ruby>孫<rt>まご</rt></ruby>がかわいいです。",
-      "example_meaning": "손주가 귀엽습니다."
+      "word": "これから",
+      "reading": "これから",
+      "meaning": "지금부터, 앞으로",
+      "example": "これから<ruby>頑張<rt>がんば</rt></ruby>ります。",
+      "example_meaning": "앞으로 열심히 하겠습니다."
     }
   ]
 }

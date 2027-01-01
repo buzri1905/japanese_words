@@ -2338,7 +2338,7 @@
       "meaning": "열다",
       "example": "<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けてください。",
       "example_meaning": "창문을 열어 주세요.",
-      "used_date": null
+      "used_date": "2027-01-02"
     },
     {
       "id": 235,
@@ -2408,7 +2408,7 @@
       "meaning": "들다, 가지다",
       "example": "<ruby>鞄<rt>かばん</rt></ruby>を<ruby>持<rt>も</rt></ruby>ちます。",
       "example_meaning": "가방을 듭니다.",
-      "used_date": null
+      "used_date": "2027-01-02"
     },
     {
       "id": 242,
@@ -8238,7 +8238,7 @@
       "meaning": "지금부터, 앞으로",
       "example": "これから<ruby>頑張<rt>がんば</rt></ruby>ります。",
       "example_meaning": "앞으로 열심히 하겠습니다.",
-      "used_date": null
+      "used_date": "2027-01-02"
     },
     {
       "id": 825,
